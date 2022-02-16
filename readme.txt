@@ -1,19 +1,19 @@
-=== Embed LottieFiles- Lottie player for WordPress block editor.  ===
+=== Lottie Player - Gutenberg Block ===
 Contributors: abuhayat, charlescormier
 Donate link: https://gum.co/wpdonate/
-Tags: block, lottiefiles, lottie, Gutenberg block, animation
+Tags: block, lottie player, json player, lottie animation, Gutenberg block
 Requires at least: 5.0+
-Tested up to: 5.8.2
-Stable tag: 1.0.0
+Tested up to: 5.9
+Stable tag: 1.0.1
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
-Embed Lottie animations on your website.
+A powerful web player for Wordpress Website. Implement Lottie animations on a website in just a few clicks.
 
 == Description ==
 
-Embed Lottie animations on your website with just a few clicks.
+A powerful web player for Wordpress Website. Implement Lottie animations on a website in just a few clicks.
 
 
 **[Demos](https://bblockswp.com/demo/lottie-player/)**
@@ -24,7 +24,7 @@ Embed Lottie animations on your website with just a few clicks.
 
 
 = How to use =
-- First install the Lottie Player block plugin
+- First install the Lottie Player block plugin.
 - Add the Lottie Player block from the block category called "Widgets" in Gutenberg editor.
 - You can change block settings from the right side settings sidebar.
 - Enjoy!
@@ -105,11 +105,17 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 1.0.1 =
+* Performance upgrade
+
 = 1.0.0 =
 * Initial Release
 
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+* Performance upgrade
 
 = 1.0.0 =
 * Initial Release
