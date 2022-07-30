@@ -1,0 +1,329 @@
+# Copyright (C) 2022 bPlugins LLC
+# This file is distributed under the GPLv3.
+msgid ""
+msgstr ""
+"Project-Id-Version: Lottie Player - Block 1.0.7\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/embed-lottie-player\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2022-06-15T14:24:52+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.6.0\n"
+"X-Domain: lottie-player\n"
+
+#. Plugin Name of the plugin
+msgid "Lottie Player - Block"
+msgstr ""
+
+#. Description of the plugin
+msgid "Lottie player for display lottie files."
+msgstr ""
+
+#. Author of the plugin
+msgid "bPlugins LLC"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "http://bplugins.com"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:66
+msgid "Normal"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:67
+msgid "Bounce"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:71
+msgid "No Interactivity (Pro)"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:72
+msgid "Sync with scroll (Pro)"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:73
+msgid "Scroll with offset (Pro)"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:74
+msgid "Sync animation with cursor position (Pro)"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:75
+msgid "Sync animation with cursor horizontal movement (Pro)"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:76
+msgid "Play animation on click (Pro)"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:78
+msgid "Play animation when visible (Pro)"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:89
+msgid "General"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:90
+msgid "Style"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:121
+#: dist/editor.js:123
+msgid "Pro"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:135
+msgid "Help"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:137
+msgid "Read Documentation"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:142
+msgid "Would you please rate us?"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:143
+msgid "We are new and we need your help to grow!🙏"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:149
+msgid "Player Settings"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:150
+msgid "Lottie Json file url:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:153
+msgid "Show Controls"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:155
+msgid "Enable Autoplay"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:157
+msgid "Enable Loop"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:159
+msgid "Enable Hover"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:160
+msgid "Mode:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:161
+msgid "Direction:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:162
+msgid "Count:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:163
+msgid "Speed:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:164
+msgid "Interval:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:181
+msgid "Link the player:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:185
+msgid "Open link in new tab"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:189
+msgid "Interactivity"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:190
+msgid "Interactivity:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:194
+#: dist/editor.js:227
+msgid "Caption"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:195
+msgid "Show Caption"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:197
+msgid "Text:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:203
+msgid "Player"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:204
+msgid "Width:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:206
+#: dist/editor.js:213
+msgid "Background Color:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:210
+msgid "Controls"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:211
+msgid "Height:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:215
+msgid "Icons Color:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:217
+msgid "Icons Hover Color:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:219
+msgid "Icons Active Color:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:221
+msgid "Track Color:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:223
+msgid "Thumb Color:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:228
+msgid "Text Align:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:229
+msgid "Typography:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:230
+msgid "Colors(text and background):"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:231
+msgid "Padding:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:232
+msgid "Margin:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:241
+msgid "Player in left"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:242
+msgid "Player in center"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:243
+msgid "Player in right"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:248
+msgid "Upgrade To Pro"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:251
+msgid "Learn More"
+msgstr ""
+
+#: block.json
+msgctxt "block title"
+msgid "Lottie Player"
+msgstr ""
+
+#: block.json
+msgctxt "block description"
+msgid "Lottie player for display lottie files."
+msgstr ""
+
+#: block.json
+msgctxt "block keyword"
+msgid "lottie player"
+msgstr ""
+
+#: block.json
+msgctxt "block keyword"
+msgid "json player"
+msgstr ""
+
+#: block.json
+msgctxt "block keyword"
+msgid "lottie animation"
+msgstr ""

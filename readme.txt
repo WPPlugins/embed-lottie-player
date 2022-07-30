@@ -1,23 +1,21 @@
 === Lottie Player block - Implement Lottie animations. ===
 Contributors: abuhayat, charlescormier
 Donate link: https://gum.co/wpdonate/
-Tags: block, lottie player, json player, lottie animation, Gutenberg block
+Tags: lottie, block, Gutenberg block, animation, animations, motion
 Requires at least: 5.0+
-Tested up to: 5.9.3
-Stable tag: 1.0.5
+Tested up to: 6.0
+Stable tag: 1.0.7
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
-Embed Lottiefiels animations 
+Embed LottieFiles animations.
 
 == Description ==
 
 Lottie Player is a helpful block Plugin for WordPress's Gutenberg block editor. It contains many features that help you embed LottieFiles animation into your WordPress websites. LottieFiles provides animation, and motion graphics assets for modern websites.
 
-You can embed any Lottiefiles animations, json files to your WordPress Posts, Pages, Widgets and more. This plugin packed with many useful features. You can show your Lottie files exactly the way you want. This plugin has a huge number of options that you can use to achieve your desired goal.
-
-
+You can embed any LottieFiles animations, json files to your WordPress Posts, Pages, Widgets and more. This plugin packed with many useful features. You can show your Lottie files exactly the way you want. This plugin has a huge number of options that you can use to achieve your desired goal.
 
 
 **[Live Demo](https://lpb.bplugins.com/)**
@@ -25,29 +23,25 @@ You can embed any Lottiefiles animations, json files to your WordPress Posts, Pa
 
 
 = Features =
-
 - **Fully Customizable**: All the options you need to arrange the showcase to your liking are available here.
 
-- **Custom Styles: Apply styles in the player such as width, background color, control height, background color, and control buttons color.
+- **Custom styles**: Apply styles in Player such as width, alignment, background color. Also, apply control height, background color, icons color, icons hover color, icons active colors, track color, thumb color.
 
-- **Lightweight: A single JavaScript library is used that makes the player very Lightweight.
+- **Lightweight**: A single JavaScript library is used that makes the player very Lightweight.
 
-- **Autoplay: Auto rotation gives a 360-degree view of the model without any interaction with the model
 
-- **Control: Enable/disable the full-screen view.
+= Pro Features =
+- **Upload File:** Upload lottie json file from media library.
 
-- **Lazy Load: Lazy load improves the page loading speed.
+- **Direction:** Direction settings in lottie player.
 
-- **Upload File: Upload Lottie JSON file from the media library.
+- **Link tab:** Option for open link in new tab.
 
-- **Direction: Direction settings in Lottie player.
+- **Interactivity:** Interactivity option in lottie player.
 
-- **Link tab: Added new options to hyperlink your animation
+- **Caption:** Display the caption for lottie player.
 
-- **Interactivity: Added Interactivity option in Lottie player.
-
-- **Caption: Display the caption for Lottie player
-
+- **Caption Style:** Style the caption, such as text align, typography, colors(text and background), padding and margin.
 
 
 = How to use =
@@ -132,6 +126,15 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 1.0.7 =
+* Add translate feature
+
+= 1.0.6 =
+* Add custom category
+
+= 1.0.5 =
+* Pro Release
+
 = 1.0.5 =
 * Performance Improvement
 
@@ -153,6 +156,15 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Upgrade Notice ==
+
+= 1.0.7 =
+* Add translate feature
+
+= 1.0.6 =
+* Add custom category
+
+= 1.0.5 =
+* Pro Release
 
 = 1.0.5 =
 * Performance Improvement
