@@ -1,10 +1,10 @@
 === Lottie Player block - Implement Lottie animations. ===
 Contributors: abuhayat, charlescormier
-Donate link: https://gum.co/wpdonate/
+Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: lottie, block, Gutenberg block, animation, animations, motion
 Requires at least: 5.0+
-Tested up to: 6.0
-Stable tag: 1.0.7
+Tested up to: 6.2
+Stable tag: 1.0.8
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -18,8 +18,8 @@ Lottie Player is a helpful block Plugin for WordPress's Gutenberg block editor. 
 You can embed any LottieFiles animations, json files to your WordPress Posts, Pages, Widgets and more. This plugin packed with many useful features. You can show your Lottie files exactly the way you want. This plugin has a huge number of options that you can use to achieve your desired goal.
 
 
-**[Live Demo](https://lpb.bplugins.com/)**
-**[Buy The PRO Version](https://lpb.bplugins.com/buy-now/)**
+**[Live Demo](https://bplugins.com/products/lottie-player)**
+**[Buy The PRO Version](https://bplugins.com/products/lottie-player/#pricing)**
 
 
 = Features =
@@ -64,15 +64,15 @@ You can embed any LottieFiles animations, json files to your WordPress Posts, Pa
 
 = ⭐ Check out our other WordPress Plugins- =
 
-🔥 **[Html5 Audio Player](https://audioplayerwp.com/)** – Best audio player plugin for WordPress.
+🔥 **[Html5 Audio Player](https://bplugins.com/products/html5-audio-player)** – Best audio player plugin for WordPress.
 
-🔥 **[Html5 Video Player](https://wpvideoplayer.com/)** – Best video player plugin for WordPress.
+🔥 **[Html5 Video Player](https://bplugins.com/products/html5-video-player)** – Best video player plugin for WordPress.
 
-🔥 **[PDF Poster](http://pdfposter.com/)** – A fully-featured PDF Viewer Plugin for WordPress.
+🔥 **[PDF Poster](https://bplugins.com/products/pdf-poster)** – A fully-featured PDF Viewer Plugin for WordPress.
 
-🔥 **[StreamCast](https://wordpress.org/plugins/streamcast)** – A fully-featured Radio Player Plugin for WordPress.
+🔥 **[StreamCast](https://bplugins.com/products/streamcast-radio-player)** – A fully-featured Radio Player Plugin for WordPress.
 
-🔥 **[3D Viewer](https://3d-viewer.bplugins.com/)** – Display interactive 3D models on the webs.
+🔥 **[3D Viewer](https://bplugins.com/products/3d-viewer)** – Display interactive 3D models on the webs.
 
 
 == Installation ==
@@ -126,6 +126,10 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 1.0.8 =
+* Fix Control showing for a moment.
+* Fix free-pro activation conflict.
+
 = 1.0.7 =
 * Add translate feature
 
@@ -156,6 +160,10 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Upgrade Notice ==
+
+= 1.0.8 =
+* Fix Control showing for a moment.
+* Fix free-pro activation conflict.
 
 = 1.0.7 =
 * Add translate feature
