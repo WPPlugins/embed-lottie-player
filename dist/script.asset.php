@@ -1,5 +1,5 @@
 <?php
 return [
-	'dependencies' => [ 'wp-element', 'lottiePlayer' ],
+	'dependencies' => [ 'react', 'react-dom', 'dotLottiePlayer', 'lottieInteractivity' ],
 	'version' => LPB_PLUGIN_VERSION
 ];

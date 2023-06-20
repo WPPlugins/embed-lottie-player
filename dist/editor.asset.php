@@ -1,5 +1,5 @@
 <?php
 return [
-	'dependencies' => [ 'wp-element', 'wp-blocks', 'wp-block-editor', 'wp-i18n', 'wp-components', 'lottiePlayer' ],
+	'dependencies' => [ 'wp-api', 'wp-blob', 'wp-block-editor', 'wp-blocks', 'wp-data', 'wp-element', 'wp-i18n', 'wp-components', 'dotLottiePlayer' ],
 	'version' => LPB_PLUGIN_VERSION
 ];

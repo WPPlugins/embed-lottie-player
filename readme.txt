@@ -2,9 +2,9 @@
 Contributors: abuhayat, charlescormier
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: lottie, block, Gutenberg block, animation, animations, motion
-Requires at least: 5.0+
-Tested up to: 6.2
-Stable tag: 1.0.8
+Requires at least: 5.8+
+Tested up to: 6.2.2
+Stable tag: 1.1.0
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -126,34 +126,35 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 1.1.0 =
+* Support .lottie file.
+
+= 1.0.9 =
+* License activation problem fix.
+
 = 1.0.8 =
-* Fix Control showing for a moment.
-* Fix free-pro activation conflict.
+* Fix Play animation when visible.
 
 = 1.0.7 =
-* Add translate feature
+* Fix Control showing for a moment.
 
 = 1.0.6 =
-* Add custom category
+* Added license activation system.
 
 = 1.0.5 =
-* Pro Release
-
-= 1.0.5 =
-* Performance Improvement
+* Fix free-pro activation conflict.
 
 = 1.0.4 =
-* Fix HTTP_HOST undefined issue
+* Add shortcode feature
 
 = 1.0.3 =
-* Reduce PHP Code
-* Performance Improvement
+* Add translate feature
 
 = 1.0.2 =
-* Add link in player
+* Not load scripts if block not used
 
 = 1.0.1 =
-* Performance upgrade
+* Add Scroll relative to container interactivity
 
 = 1.0.0 =
 * Initial Release
@@ -161,34 +162,35 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Upgrade Notice ==
 
+= 1.1.0 =
+* Support .lottie file.
+
+= 1.0.9 =
+* License activation problem fix.
+
 = 1.0.8 =
-* Fix Control showing for a moment.
-* Fix free-pro activation conflict.
+* Fix Play animation when visible.
 
 = 1.0.7 =
-* Add translate feature
+* Fix Control showing for a moment.
 
 = 1.0.6 =
-* Add custom category
+* Added license activation system.
 
 = 1.0.5 =
-* Pro Release
-
-= 1.0.5 =
-* Performance Improvement
+* Fix free-pro activation conflict.
 
 = 1.0.4 =
-* Fix HTTP_HOST undefined issue
+* Add shortcode feature
 
 = 1.0.3 =
-* Reduce PHP Code
-* Performance Improvement
+* Add translate feature
 
 = 1.0.2 =
-* Add link in player
+* Not load scripts if block not used
 
 = 1.0.1 =
-* Performance upgrade
+* Add Scroll relative to container interactivity
 
 = 1.0.0 =
 * Initial Release

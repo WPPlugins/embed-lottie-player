@@ -1,0 +1,11 @@
+{
+	"prefix": "lpb_pro",
+	"permalinks": [
+		"lpb"
+	],
+	"features": {
+		"license": true,
+		"optIn": false
+	},
+	"isBlock": false
+}
