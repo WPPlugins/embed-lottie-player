@@ -1,6 +1,6 @@
 <?php
 
-class License extends BSDK{
+class BSDKLicense extends BSDK{
 
     protected $permalinks = [];
     function __construct($config, $__FILE__){
@@ -115,6 +115,10 @@ class License extends BSDK{
                 })
             </script>
             <?php
+        }
+
+        if($this->blockHandler){
+            wp_enqueue_script('bsdk-license');
         }
     }
 

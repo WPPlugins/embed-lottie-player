@@ -1,5 +1,6 @@
 {
   "prefix": "",
+  "blockHandler": false,
   "permalinks": [],
   "features": {
     "license": false,

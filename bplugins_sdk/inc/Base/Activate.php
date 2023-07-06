@@ -6,6 +6,7 @@ class Activate extends BSDK{
     protected $status = false;
     protected $post_type = '';
     protected $nonce = null;
+    protected $last_check = null;
     protected $marketing_allowed = false;
     protected static $_instance = null;
 
@@ -54,7 +55,8 @@ class Activate extends BSDK{
     function admin_init(){
         $redirect = get_option("$this->prefix-redirect", false);
         if(!$redirect && !str_contains($_SERVER['REQUEST_URI'], 'post.php') && !str_contains( $_SERVER['REQUEST_URI'], 'post-new.php' )){
-            wp_redirect("admin.php?page=".dirname($this->base_name));
+            // wp_redirect("admin.php?page=".dirname($this->base_name));
+            update_option("$this->prefix-redirect", true);
         }
     }
 

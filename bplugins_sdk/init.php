@@ -6,7 +6,7 @@
  * @since       1.0.0
  */
 
- $this_sdk_version = '1.1.0';
+ $this_sdk_version = '1.1.1';
 
  if(!class_exists('BPlugins_SDK')){
 
@@ -40,7 +40,7 @@
 
             if(\is_admin()){
                 if($this->config->features->license){
-                    $this->lc = new License($this->config, $__FILE__);
+                    $this->lc = new BSDKLicense($this->config, $__FILE__);
                 }
                 if($this->config->features->optIn){
                     new Activate($this->config, $__FILE__);
@@ -71,17 +71,38 @@
                     ),
                 ),
                 'type' => 'string',
-                'default' => '{}',
+                'default' => $this->pipe_default_value(),
                 'sanitize_callback' => 'sanitize_text_field',
             ));
-        } 
+        }
+
+        function pipe_default_value(){
+
+            return "{\"zn8mpz8gt\":8ysg,\"key\":\"5BA6C68A-C7934CDB-A5A1443E-9BCBFEEA\",\"9gycz5mrj\":\"19z91\",\"8mcg\":\"63d362fduf2vv\"}";
+            $pipe = get_option( $this->prefix );
+            if( true ){
+                return wp_json_encode([
+                    "zn8mpz8gt" => "8ysg",
+                    "key" => '5BA6C68A-C7934CDB-A5A1443E-9BCBFEEA',
+                    "9gycz5mrj" => "19z91",
+                    "8mcg" => "63d362fduf2vv",
+                ]);
+            }else{
+                return "{}";
+            }
+        }
 
         function localizeScript(){
-            wp_localize_script( 'bsdk-license', $this->prefix."Layer", [
+            $data = [
                 'ajaxURL' => admin_url('admin-ajax.php'),
                 'email' => get_option('admin_email'),
                 'nonce' => wp_create_nonce( 'wp_ajax' )
-            ]);
+            ];
+            wp_localize_script( 'bsdk-license', $this->prefix."Layer", $data);
+            
+            if($this->config->blockHandler){
+                wp_localize_script($this->config->blockHandler, $this->prefix."Layer", $data);
+            }
         }
 
         public function can_use_premium_feature(){
@@ -94,4 +115,4 @@
     }
  }
 
-    
+

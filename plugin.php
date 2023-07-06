@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Lottie Player - Block
  * Description: Lottie player for display lottie files.
- * Version: 1.1.0
+ * Version: 1.1.1
  * Author: bPlugins LLC
  * Author URI: http://bplugins.com
  * License: GPLv3
@@ -14,7 +14,7 @@
 if ( !defined( 'ABSPATH' ) ) { exit; }
 
 // Constant
-define( 'LPB_PLUGIN_VERSION', isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.1.0' );
+define( 'LPB_PLUGIN_VERSION', isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.1.1' );
 define( 'LPB_DIR', plugin_dir_url( __FILE__ ) );
 define( 'LPB_ASSETS_DIR', LPB_DIR . 'assets/' );
 
@@ -26,6 +26,7 @@ if( !function_exists( 'lpb_init' ) ) {
 	}
 	lpb_init();
 }else {
+	global $lpb_bs;
 	$lpb_bs->uninstall_plugin( __FILE__ );
 }
 
@@ -119,9 +120,11 @@ class LPBLottiePlayer{
 
 	function render( $attributes ){
 		extract( $attributes );
+		global $lpb_bs;
 
 		$className = $className ?? '';
-		$blockClassName = 'wp-block-lpb-lottie-player ' . $className . ' align' . $align;
+		$extraClass = $lpb_bs->can_use_premium_feature() ? 'premium' : 'free';
+		$blockClassName = "wp-block-lpb-lottie-player $extraClass $className align$align";
 
 		ob_start(); ?>
 		<div class='<?php echo esc_attr( $blockClassName ); ?>' id='lpbLottiePlayer-<?php echo esc_attr( $cId ); ?>' data-attributes='<?php echo esc_attr( wp_json_encode( $attributes ) ); ?>'></div>

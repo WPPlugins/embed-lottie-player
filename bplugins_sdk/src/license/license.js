@@ -121,7 +121,9 @@ class LicenseHandler {
       body: JSON.stringify(data),
     })
       .then((res) => res.json())
-      .then((res) => res);
+      .then((res) => {
+        return res;
+      });
     return response;
   }
 
@@ -151,7 +153,6 @@ class LicenseHandler {
 
   async syncLicense() {
     const website = window.location.origin.replace(/(^\w+:|^)\/\//, "").replace("/", "");
-    console.log("sync");
     const data = new FormData();
     data.append("action", `${this.prefix}_sync_license_key`);
     data.append("website", website);
@@ -163,9 +164,7 @@ class LicenseHandler {
         body: data,
       })
         .then((res) => res.json())
-        .then((res) => {
-          console.log(res);
-        });
+        .then((res) => {});
     } catch (error) {
       console.log(error.message);
     }
@@ -220,14 +219,14 @@ class LicenseHandler {
 
   async verifyGumroad(key) {
     let response = {};
+    const licenseKey = key.includes("$") ? scramble(key, "decode") : key;
 
     const verify = async (data) => {
-      console.log(data, key);
       let response = {};
       let res = await fetch("https://api.gumroad.com/v2/licenses/verify", {
         method: "POST",
         headers: { "content-Type": "application/json" },
-        body: JSON.stringify({ ...data, license_key: key }),
+        body: JSON.stringify({ ...data, license_key: licenseKey }),
       })
         .then((res) => res.json())
         .then((res) => res);
@@ -273,15 +272,22 @@ class LicenseHandler {
   getQuantity(response) {
     const variants = {
       "(Single Site)": 1,
+      "Single Site License": 1,
       "Single Site ": 1,
       "(3 Sites)": 3,
+      "3 Sites License": 3,
       "( 3 Sites)": 3,
       "3 Sites": 3,
       "(3 Sites License)": 3,
       "(5 Sites)": 5,
+      "5 Sites": 5,
       "(Developer  - Unlimited)": 1000,
+      "Developer / Unlimited": 1000,
       "Developer / Unlimited sites": 1000,
+      "Developer/Agency license for Unlimited Sites": 1000,
+      "Developer/Agency License - Unlimited Site": 1000,
       "(Developer)": 1000,
+      Agency: 1000,
     };
     let quantity = variants[response?.purchase?.variants] || 1;
 

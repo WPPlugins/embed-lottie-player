@@ -19,6 +19,7 @@ if ( ! defined( 'WP_B__DIR' ) ) {
 if ( ! defined( 'WP_B__CONFIG' ) ) {
     define( 'WP_B__CONFIG', [
         'prefix' => '',
+        'blockHandler' => false,
         'permalinks' => [],
         'features' => [
             'license' => false,

@@ -4,7 +4,7 @@ Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: lottie, block, Gutenberg block, animation, animations, motion
 Requires at least: 5.8+
 Tested up to: 6.2.2
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -15,39 +15,58 @@ Embed LottieFiles animations.
 
 Lottie Player is a helpful block Plugin for WordPress's Gutenberg block editor. It contains many features that help you embed LottieFiles animation into your WordPress websites. LottieFiles provides animation, and motion graphics assets for modern websites.
 
-You can embed any LottieFiles animations, json files to your WordPress Posts, Pages, Widgets and more. This plugin packed with many useful features. You can show your Lottie files exactly the way you want. This plugin has a huge number of options that you can use to achieve your desired goal.
+You can embed any LottieFiles animations, json or dotlottie files to your WordPress Posts, Pages, Widgets and more. This plugin is packed with many useful features. You can show your Lottie files exactly the way you want. This plugin has a huge number of options that you can use to achieve your desired goal.
 
 
 **[Live Demo](https://bplugins.com/products/lottie-player)**
 **[Buy The PRO Version](https://bplugins.com/products/lottie-player/#pricing)**
+**[Documentation](https://bplugins.com/docs/lottie-player)**
 
 
 = Features =
-- **Fully Customizable**: All the options you need to arrange the showcase to your liking are available here.
+- **File**: Enter both the .json and .lottie file url.
 
-- **Custom styles**: Apply styles in Player such as width, alignment, background color. Also, apply control height, background color, icons color, icons hover color, icons active colors, track color, thumb color.
+- **Controls:** You can show controls to allow users to interact with the player.
 
-- **Lightweight**: A single JavaScript library is used that makes the player very Lightweight.
+- **Autoplay:** You have the option to enable autoplay, allowing the animation to start automatically.
+
+- **Loop:** You can enable looping, making the animation repeat seamlessly.
+
+- **Link:** You can add a link to the player, allowing users to navigate to a specific URL.
+
+- **Width and Align the player**: You can set the width for the player to match your desired design. Also, can align the player to the left, center, or right within its container.
+
+- **Customize the player controls**: Adjust the Height, Background Color, Icons Color, Icons Hover Color, Icon Active Color, Tracker Color, and Thumb Color to fit your website's style.
 
 
 = Pro Features =
-- **Upload File:** Upload lottie json file from media library.
+- **Upload File:** Upload both the .json and .lottie file formats to use with Lottie Player.
 
-- **Direction:** Direction settings in lottie player.
+- **Hover:** The hover feature lets you enable interaction when the mouse hovers over the player.
 
-- **Link tab:** Option for open link in new tab.
+- **Mode:** You can choose from different playback modes to control how the animation behaves.
 
-- **Interactivity:** Interactivity option in lottie player.
+- **Direction:** You can set the animation’s direction, such as forward or backward.
 
-- **Caption:** Display the caption for lottie player.
+- **Count:** This feature allows you to specify the number of times the animation should play.
 
-- **Caption Style:** Style the caption, such as text align, typography, colors(text and background), padding and margin.
+- **Speed:** You can adjust the playback speed of the animation.
+
+- **Interval:** This option enables you to set an interval between animation loops.
+
+- **Open link in a new tab:** Enable to open the link in the new tab.
+
+- **Interactivity:** Set different Interactivity such as **Sync with scroll, Scroll relative to container, Scroll with offset, Sync animation with cursor position, Sync animation with cursor horizontal movement, Play animation on click, Play animation when visible**.
+
+- **Caption:** Show caption below the player.
+
+- **Caption Styles:** Customize the caption's appearance, including Text Align, Typography, Colors(text and background), Padding, and Margin.
 
 
 = How to use =
-- First install the Lottie Player block plugin.
-- Add the Lottie Player block from the block category called "Widgets" in Gutenberg editor.
-- You can change block settings from the right side settings sidebar.
+- First, install the Lottie Player block plugin.
+- Add the Lottie Player block from the block category called "Widgets" in the Gutenberg editor.
+- You can change block settings from the right-side settings sidebar.
 - Enjoy!
 
 * For installation help click on Installation Tab
@@ -95,21 +114,33 @@ You can embed any LottieFiles animations, json files to your WordPress Posts, Pa
 
 == Frequently Asked Questions ==
 
-= Is Lottie Player Block free? =
+= Can I upload the Lottie file? =
 
-Yes, Lottie Player Block is a free Gutenberg block plugin.
+Yes, you can upload both the .json and .lottie file formats to use with Lottie Player. Please note that uploading files is a premium feature.
 
-= Does it work with any WordPress theme? =
+= Can I set the width and align the player? =
 
-Yes, it will work with any standard WordPress theme.
+Absolutely! you can set the width for the player to match your desired design. Also, can align the player to the left, center, or right within its container.
 
-= Can I change block settings? =
+= Can I control the player? =
 
-Yes, you can change block settings from the Gutenberg block editor's right sidebar.
+Yes, you can show the controls and interact with them to control the Lottie Player.
 
-= How many times can I reuse a block? =
+= How many options has for the Lottie Player? =
 
-You can use unlimited times as you want.
+You can show Controls, enable Autoplay, Loop and Link to the player for free. Also has premium feature such as enable Hover, set Mode, Direction, Count, Speed, Interval, and toggle Link in a new tab.
+
+= Can I use interactivity with the Lottie player? =
+
+Yes, Lottie Player supports various interactive features as part of its premium features. You can use interactivity such as 'Sync with scroll, Scroll relative to container, Scroll with offset, Sync animation with cursor position, Sync animation with cursor horizontal movement, Play animation on click, Play animation when visible'.
+
+= Can I display caption below the player? =
+
+Absolutely! Lottie Player allows you to show caption below the player. You can customize the caption's appearance, including Text Align, Typography, Colors(text and background), Padding, and Margin. Please note that caption is a premium feature.
+
+= Can I customize the player controls? =
+
+Yes, Lottie Player provides options to customize the design of the controls. You can adjust the Height, Background Color, Icons Color, Icons Hover Color, Icon Active Color, Tracker Color, and Thumb Color to fit your website's style.
 
 = Where can I get support? =
 
@@ -125,6 +156,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Changelog ==
+
+= 1.1.1 =
+* Fix align issue.
 
 = 1.1.0 =
 * Support .lottie file.
@@ -161,6 +195,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Upgrade Notice ==
+
+= 1.1.1 =
+* Fix align issue.
 
 = 1.1.0 =
 * Support .lottie file.

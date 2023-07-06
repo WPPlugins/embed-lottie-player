@@ -1,5 +1,6 @@
 {
 	"prefix": "lpb_pro",
+	"blockHandler": false,
 	"permalinks": [
 		"lpb"
 	],
