@@ -3,8 +3,8 @@ Contributors: abuhayat, charlescormier
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: lottie, block, Gutenberg block, animation, animations, motion
 Requires at least: 5.8+
-Tested up to: 6.2.2
-Stable tag: 1.1.1
+Tested up to: 6.3
+Stable tag: 1.1.2
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -15,7 +15,7 @@ Embed LottieFiles animations.
 
 Lottie Player is a helpful block Plugin for WordPress's Gutenberg block editor. It contains many features that help you embed LottieFiles animation into your WordPress websites. LottieFiles provides animation, and motion graphics assets for modern websites.
 
-You can embed any LottieFiles animations, json or dotlottie files to your WordPress Posts, Pages, Widgets and more. This plugin is packed with many useful features. You can show your Lottie files exactly the way you want. This plugin has a huge number of options that you can use to achieve your desired goal.
+You can embed any LottieFiles animations, .json or .dotlottie files to your WordPress Posts, Pages, Widgets and more. This plugin is packed with many useful features. You can show your Lottie files exactly the way you want. This plugin has a huge number of options that you can use to achieve your desired goal.
 
 
 **[Live Demo](https://bplugins.com/products/lottie-player)**
@@ -56,7 +56,7 @@ You can embed any LottieFiles animations, json or dotlottie files to your WordPr
 
 - **Open link in a new tab:** Enable to open the link in the new tab.
 
-- **Interactivity:** Set different Interactivity such as **Sync with scroll, Scroll relative to container, Scroll with offset, Sync animation with cursor position, Sync animation with cursor horizontal movement, Play animation on click, Play animation when visible**.
+- **Interactivity:** Set different Interactivity such as **Sync with scroll, Scroll relative to the container, Scroll with offset, Sync animation with cursor position, Sync animation with cursor horizontal movement, Play animation on click, Play animation when visible**.
 
 - **Caption:** Show caption below the player.
 
@@ -128,15 +128,15 @@ Yes, you can show the controls and interact with them to control the Lottie Play
 
 = How many options has for the Lottie Player? =
 
-You can show Controls, enable Autoplay, Loop and Link to the player for free. Also has premium feature such as enable Hover, set Mode, Direction, Count, Speed, Interval, and toggle Link in a new tab.
+You can show Controls, enable Autoplay, Loop and Link to the player for free. Also has premium features such as enable Hover, set Mode, Direction, Count, Speed, Interval, and toggle Link in a new tab.
 
 = Can I use interactivity with the Lottie player? =
 
-Yes, Lottie Player supports various interactive features as part of its premium features. You can use interactivity such as 'Sync with scroll, Scroll relative to container, Scroll with offset, Sync animation with cursor position, Sync animation with cursor horizontal movement, Play animation on click, Play animation when visible'.
+Yes, Lottie Player supports various interactive features as part of its premium features. You can use interactivity such as 'Sync with scroll, Scroll relative to the container, Scroll with offset, Sync animation with cursor position, Sync animation with cursor horizontal movement, Play animation on click, Play animation when visible'.
 
-= Can I display caption below the player? =
+= Can I display the caption below the player? =
 
-Absolutely! Lottie Player allows you to show caption below the player. You can customize the caption's appearance, including Text Align, Typography, Colors(text and background), Padding, and Margin. Please note that caption is a premium feature.
+Absolutely! Lottie Player allows you to show the caption below the player. You can customize the caption's appearance, including Text Align, Typography, Colors(text and background), Padding, and Margin. Please note that caption is a premium feature.
 
 = Can I customize the player controls? =
 
@@ -156,6 +156,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Changelog ==
+
+= 1.1.2 =
+* Fix license issue.
 
 = 1.1.1 =
 * Fix align issue.
@@ -195,6 +198,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Upgrade Notice ==
+
+= 1.1.2 =
+* Fix license issue.
 
 = 1.1.1 =
 * Fix align issue.

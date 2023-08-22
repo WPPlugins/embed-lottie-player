@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: Lottie Player - Block 1.1.1\n"
+"Project-Id-Version: Lottie Player - Block 1.1.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/embed-lottie-player\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2023-06-20T14:54:15+00:00\n"
+"POT-Creation-Date: 2023-07-06T06:44:25+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.6.0\n"
 "X-Domain: lottie-player\n"
@@ -62,468 +62,468 @@ msgstr ""
 
 #: assets/js/admin.js:7
 #: dist/editor.js:1
-#: dist/editor.js:6809
+#: dist/editor.js:6821
 msgid "Copied Successfully!"
 msgstr ""
 
 #: assets/js/admin.js:9
 #: dist/editor.js:1
-#: dist/editor.js:6811
-#: dist/editor.js:6842
+#: dist/editor.js:6823
+#: dist/editor.js:6859
 msgid "Copy To Clipboard"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6701
+#: dist/editor.js:6713
 msgid "Explore new features in Pro"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6704
+#: dist/editor.js:6716
 msgid "Upload File: "
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6704
+#: dist/editor.js:6716
 msgid "Upload lottie json file from media library."
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6706
+#: dist/editor.js:6718
 msgid "Direction: "
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6706
+#: dist/editor.js:6718
 msgid "Direction settings in lottie player."
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6708
+#: dist/editor.js:6720
 msgid "Link tab: "
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6708
+#: dist/editor.js:6720
 msgid "Option for open link in new tab."
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6710
+#: dist/editor.js:6722
 msgid "Interactivity: "
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6710
+#: dist/editor.js:6722
 msgid "Interactivity option in lottie player."
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6712
+#: dist/editor.js:6724
 msgid "Caption: "
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6712
+#: dist/editor.js:6724
 msgid "Display the caption for lottie player."
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6714
+#: dist/editor.js:6726
 msgid "Caption Style: "
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6714
+#: dist/editor.js:6726
 msgid "Style the caption, such as text align, typography, colors(text and background), padding and margin."
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6716
+#: dist/editor.js:6728
 msgid "Shortcode: "
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6716
+#: dist/editor.js:6728
 msgid "Shortcode option to use anywhere."
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6721
+#: dist/editor.js:6733
 msgid "Upgrade Now"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6728
+#: dist/editor.js:6740
 msgid "Upload"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6729
+#: dist/editor.js:6741
 msgid "Link"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6733
+#: dist/editor.js:6745
 msgid "Normal"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6734
+#: dist/editor.js:6746
 msgid "Bounce"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6738
+#: dist/editor.js:6750
 msgid "Forward"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6739
+#: dist/editor.js:6751
 msgid "Backward"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6743
+#: dist/editor.js:6755
 msgid "No Interactivity"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6744
+#: dist/editor.js:6756
 msgid "Sync with scroll"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6745
+#: dist/editor.js:6757
 msgid "Scroll relative to container"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6746
+#: dist/editor.js:6758
 msgid "Scroll with offset"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6747
+#: dist/editor.js:6759
 msgid "Sync animation with cursor position"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6748
+#: dist/editor.js:6760
 msgid "Sync animation with cursor horizontal movement"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6749
+#: dist/editor.js:6761
 msgid "Play animation on click"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6751
+#: dist/editor.js:6763
 msgid "Play animation when visible"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6754
+#: dist/editor.js:6766
 msgid "Scroll"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6755
+#: dist/editor.js:6767
 msgid "Cursor"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6756
+#: dist/editor.js:6768
 msgid "Chain"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6760
+#: dist/editor.js:6772
 msgid "Seek"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6761
+#: dist/editor.js:6773
 msgid "Play"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6762
+#: dist/editor.js:6774
 msgid "Stop"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6763
+#: dist/editor.js:6775
 msgid "Loop"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6767
+#: dist/editor.js:6779
 msgid "Left"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6768
+#: dist/editor.js:6780
 msgid "Center"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6769
+#: dist/editor.js:6781
 msgid "Right"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6770
+#: dist/editor.js:6782
 msgid "Justify"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6774
+#: dist/editor.js:6786
 msgid "General"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6775
+#: dist/editor.js:6787
 msgid "Style"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6849
+#: dist/editor.js:6866
 msgid "Help"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6851
+#: dist/editor.js:6868
 msgid "Read Documentation"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6856
+#: dist/editor.js:6873
 msgid "Would you please rate us?"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6857
+#: dist/editor.js:6874
 msgid "We are new and we need your help to grow!🙏"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6863
-#: dist/editor.js:7022
+#: dist/editor.js:6880
+#: dist/editor.js:7039
 msgid "Player"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6864
+#: dist/editor.js:6881
 msgid "Lottie file url:"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6865
+#: dist/editor.js:6882
 msgid "Enter lottie file url"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6866
+#: dist/editor.js:6883
 msgid "Support only .json or .lottie file!"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6868
+#: dist/editor.js:6885
 msgid "Show Controls"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6870
+#: dist/editor.js:6887
 msgid "Enable Autoplay"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6872
+#: dist/editor.js:6889
 msgid "Enable Loop"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6874
+#: dist/editor.js:6891
 msgid "Enable Hover"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6876
+#: dist/editor.js:6893
 msgid "Mode:"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6878
+#: dist/editor.js:6895
 msgid "Direction:"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6880
+#: dist/editor.js:6897
 msgid "Count (Set 0 to infinite):"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6882
+#: dist/editor.js:6899
 msgid "Speed:"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6884
+#: dist/editor.js:6901
 msgid "Interval (s):"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6886
+#: dist/editor.js:6903
 msgid "Link the player:"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6888
+#: dist/editor.js:6905
 msgid "If you want to link the player, enter the link here. Otherwise, leave as blank."
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6890
+#: dist/editor.js:6907
 msgid "Open link in a new tab"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6894
+#: dist/editor.js:6911
 msgid "Interactivity"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6895
+#: dist/editor.js:6912
 msgid "Interactivity:"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6985
+#: dist/editor.js:7002
 msgid "Upload file first then change interactivity option."
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6987
+#: dist/editor.js:7004
 msgid "Interactivity will not working in backend(editor)."
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6990
+#: dist/editor.js:7007
 msgid "Container Selector"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6993
+#: dist/editor.js:7010
 msgid "Enter container selector. Ex: if id enter '#id', if class '.class' or if tag 'tag name'"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6997
-#: dist/editor.js:7006
+#: dist/editor.js:7014
+#: dist/editor.js:7023
 msgid "Offset (%)"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:7013
-#: dist/editor.js:7046
+#: dist/editor.js:7030
+#: dist/editor.js:7063
 msgid "Caption"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:7014
+#: dist/editor.js:7031
 msgid "Show Caption"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:7016
+#: dist/editor.js:7033
 msgid "Text:"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:7023
+#: dist/editor.js:7040
 msgid "Width:"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:7025
-#: dist/editor.js:7032
+#: dist/editor.js:7042
+#: dist/editor.js:7049
 msgid "Background Color:"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:7029
+#: dist/editor.js:7046
 msgid "Controls"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:7030
+#: dist/editor.js:7047
 msgid "Height:"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:7034
+#: dist/editor.js:7051
 msgid "Icons Color:"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:7036
+#: dist/editor.js:7053
 msgid "Icons Hover Color:"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:7038
+#: dist/editor.js:7055
 msgid "Icons Active Color:"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:7040
+#: dist/editor.js:7057
 msgid "Track Color:"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:7042
+#: dist/editor.js:7059
 msgid "Thumb Color:"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:7047
+#: dist/editor.js:7064
 msgid "Text Align:"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:7049
+#: dist/editor.js:7066
 msgid "Typography:"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:7051
+#: dist/editor.js:7068
 msgid "Colors:"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:7053
+#: dist/editor.js:7070
 msgid "Padding:"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:7055
+#: dist/editor.js:7072
 msgid "Margin:"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:7067
+#: dist/editor.js:7084
 msgid "Player in left"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:7068
+#: dist/editor.js:7085
 msgid "Player in center"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:7069
+#: dist/editor.js:7086
 msgid "Player in right"
 msgstr ""
 

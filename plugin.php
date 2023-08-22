@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Lottie Player - Block
  * Description: Lottie player for display lottie files.
- * Version: 1.1.1
+ * Version: 1.1.2
  * Author: bPlugins LLC
  * Author URI: http://bplugins.com
  * License: GPLv3
@@ -14,7 +14,7 @@
 if ( !defined( 'ABSPATH' ) ) { exit; }
 
 // Constant
-define( 'LPB_PLUGIN_VERSION', isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.1.1' );
+define( 'LPB_PLUGIN_VERSION', isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.1.2' );
 define( 'LPB_DIR', plugin_dir_url( __FILE__ ) );
 define( 'LPB_ASSETS_DIR', LPB_DIR . 'assets/' );
 
@@ -164,6 +164,8 @@ new LPBLottiePlayer;
 
 // Require files
 global $lpb_bs;
-if( $lpb_bs->can_use_premium_feature() ){
-	require_once plugin_dir_path( __FILE__ ) . 'inc/CustomPost.php';
+if( $lpb_bs ){
+	if( $lpb_bs->can_use_premium_feature() ){
+		require_once plugin_dir_path( __FILE__ ) . 'inc/CustomPost.php';
+	}
 }
