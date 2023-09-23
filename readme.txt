@@ -3,8 +3,8 @@ Contributors: abuhayat, charlescormier
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: lottie, block, Gutenberg block, animation, animations, motion
 Requires at least: 5.8+
-Tested up to: 6.3
-Stable tag: 1.1.2
+Tested up to: 6.3.1
+Stable tag: 1.1.3
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -73,7 +73,7 @@ You can embed any LottieFiles animations, .json or .dotlottie files to your Word
 
 
 = Feedback =
-- Liked that plugin? Hate it? Want a new feature? [Send me some feedback](mailto:support@bplugins.com 'Send feedback')
+- Liked this plugin? Hate it? Want a new feature? [Send me some feedback](mailto:support@bplugins.com 'Send feedback')
 
 
 = ⭐ Check out the Parent Plugin of this plugin- =
@@ -157,6 +157,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 1.1.3 =
+* Update SDK
+
 = 1.1.2 =
 * Fix license issue.
 
@@ -198,6 +201,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Upgrade Notice ==
+
+= 1.1.3 =
+* Update SDK
 
 = 1.1.2 =
 * Fix license issue.

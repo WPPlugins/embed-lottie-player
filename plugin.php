@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Lottie Player - Block
  * Description: Lottie player for display lottie files.
- * Version: 1.1.2
+ * Version: 1.1.3
  * Author: bPlugins LLC
  * Author URI: http://bplugins.com
  * License: GPLv3
@@ -14,7 +14,7 @@
 if ( !defined( 'ABSPATH' ) ) { exit; }
 
 // Constant
-define( 'LPB_PLUGIN_VERSION', isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.1.2' );
+define( 'LPB_PLUGIN_VERSION', isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.1.3' );
 define( 'LPB_DIR', plugin_dir_url( __FILE__ ) );
 define( 'LPB_ASSETS_DIR', LPB_DIR . 'assets/' );
 
@@ -31,8 +31,6 @@ if( !function_exists( 'lpb_init' ) ) {
 }
 
 class LPBLottiePlayer{
-	protected $lpbILA = null;
-
 	function __construct(){
 		add_action( 'init', [$this, 'onInit'] );
 		add_action( 'admin_enqueue_scripts', [$this, 'adminEnqueueScripts'] );
@@ -47,8 +45,6 @@ class LPBLottiePlayer{
 		if ( version_compare( $GLOBALS['wp_version'], '5.1' ) >= 0 ) {
 			add_filter( 'wp_check_filetype_and_ext', [$this, 'wpCheckFileTypeAndExt'], 10, 5 );
 		} else { add_filter( 'wp_check_filetype_and_ext', [$this, 'wpCheckFileTypeAndExt'], 10, 4 ); }
-
-		$this->lpbILA = isset( get_option( 'lpb_pro' )['active'] ) ? get_option( 'lpb_pro' )['active'] : false;
 	}
 
 	function onPluginActivate(){
