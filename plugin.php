@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Lottie Player - Block
  * Description: Lottie player for display lottie files.
- * Version: 1.1.3
+ * Version: 1.1.4
  * Author: bPlugins LLC
  * Author URI: http://bplugins.com
  * License: GPLv3
@@ -14,7 +14,7 @@
 if ( !defined( 'ABSPATH' ) ) { exit; }
 
 // Constant
-define( 'LPB_PLUGIN_VERSION', isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.1.3' );
+define( 'LPB_PLUGIN_VERSION', isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.1.4' );
 define( 'LPB_DIR', plugin_dir_url( __FILE__ ) );
 define( 'LPB_ASSETS_DIR', LPB_DIR . 'assets/' );
 
@@ -110,13 +110,15 @@ class LPBLottiePlayer{
 			'style'				=> 'lpb-lottie-player-style',
 			'render_callback'	=> [$this, 'render']
 		] ); // Register Block
-		
-		wp_set_script_translations( 'lpb-lottie-player-editor-script', 'lottie-player', plugin_dir_path( __FILE__ ) . 'languages' ); // Translate
+
+		wp_set_script_translations( 'lpb-lottie-player-editor-script', 'lottie-player', plugin_dir_path( __FILE__ ) . 'languages' );
 	}
 
 	function render( $attributes ){
 		extract( $attributes );
 		global $lpb_bs;
+
+		wp_set_script_translations( 'lpb-lottie-player-script', 'lottie-player', plugin_dir_path( __FILE__ ) . 'languages' );
 
 		$className = $className ?? '';
 		$extraClass = $lpb_bs->can_use_premium_feature() ? 'premium' : 'free';
