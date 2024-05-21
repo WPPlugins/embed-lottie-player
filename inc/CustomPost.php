@@ -3,11 +3,21 @@ class LPBCustomPost{
 	public $post_type = 'lpb';
 
 	public function __construct(){
+		add_action( 'admin_enqueue_scripts', [$this, 'adminEnqueueScripts'] );
 		add_action( 'init', [$this, 'onInit'] );
 		add_shortcode( 'lpb', [$this, 'onAddShortcode'] );
 		add_filter( 'manage_lpb_posts_columns', [$this, 'manageLPBPostsColumns'], 10 );
 		add_action( 'manage_lpb_posts_custom_column', [$this, 'manageLPBPostsCustomColumns'], 10, 2 );
 		add_action( 'use_block_editor_for_post', [$this, 'useBlockEditorForPost'], 999, 2 );
+		add_filter( 'custom_menu_order', [$this, 'orderSubMenu'] );
+	}
+
+	function adminEnqueueScripts( $hook ){
+		if( 'edit.php' === $hook || 'post.php' === $hook ){
+			wp_enqueue_style( 'lpb-admin-post', LPB_DIR_URL . 'dist/admin-post.css', [], LPB_VERSION );
+			wp_enqueue_script( 'lpb-admin-post', LPB_DIR_URL . 'dist/admin-post.js', [], LPB_VERSION );
+			wp_set_script_translations( 'lpb-admin-post', 'lottie-player', LPB_DIR_PATH . 'languages' );
+		}
 	}
 
 	function onInit(){
@@ -60,8 +70,8 @@ class LPBCustomPost{
 
 	function manageLPBPostsCustomColumns( $column_name, $post_ID ) {
 		if ( $column_name == 'shortcode' ) {
-			echo "<div class='lpbFrontShortcode' id='lpbFrontShortcode-$post_ID'>
-				<input value='[lpb id=$post_ID]' onclick='lpbHandleShortcode( $post_ID )'>
+			echo "<div class='bPlAdminShortcode' id='bPlAdminShortcode-$post_ID'>
+				<input value='[lpb id=$post_ID]' onclick='copyBPlAdminShortcode($post_ID)'>
 				<span class='tooltip'>Copy To Clipboard</span>
 			</div>";
 		}
@@ -72,6 +82,30 @@ class LPBCustomPost{
 			return true;
 		}
 		return $use;
+	}
+
+	function orderSubMenu( $menu_ord ){
+		global $submenu;
+
+		$sMenu = $submenu['edit.php?post_type=lpb'];
+		$arr = [];
+		if( lpbIsPremium() ){
+			if( isset( $sMenu[5] ) ){
+				$arr[] = $sMenu[5]; // Advanced Posts
+			}
+			if( isset( $sMenu[10] ) ){
+				$arr[] = $sMenu[10]; // Add New
+			}
+		}
+		if( isset( $sMenu[11] ) ){
+			$arr[] = $sMenu[11]; // Help
+		}
+		if( ( !lpbIsPremium() || LPB_HAS_PRO ) && isset( $sMenu[12] ) ){
+			$arr[] = $sMenu[12]; // Upgrade || Pricing || Account
+		}
+		$submenu['edit.php?post_type=lpb'] = $arr;
+	
+		return $menu_ord;
 	}
 }
 new LPBCustomPost();

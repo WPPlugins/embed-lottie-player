@@ -19,10 +19,6 @@
 			"type": "string",
 			"default": ""
 		},
-		"isPremium": {
-			"type": "string",
-			"default": true
-		},
 		"playerAlign": {
 			"type": "string",
 			"default": "center"
@@ -183,6 +179,5 @@
 			"preview": true
 		}
 	},
-	"editorScript": "file:dist/editor.js",
-	"script": "file:dist/script.js"
+	"editorScript": "file:../dist/editor.js"
 }
