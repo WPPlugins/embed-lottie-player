@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Lottie Player - Block
  * Description: Lottie player for display lottie files.
- * Version: 1.1.5
+ * Version: 1.1.6
  * Author: bPlugins
  * Author URI: https://bplugins.com
  * License: GPLv3
@@ -23,7 +23,7 @@ if ( function_exists( 'lpb_fs' ) || function_exists( 'lpb_init' ) ) {
 		}
 	} );
 }else{
-	define( 'LPB_VERSION', isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.1.5' );
+	define( 'LPB_VERSION', isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.1.6' );
 	define( 'LPB_DIR_URL', plugin_dir_url( __FILE__ ) );
 	define( 'LPB_DIR_PATH', plugin_dir_path( __FILE__ ) );
 	define( 'LPB_HAS_FREE', 'embed-lottie-player/plugin.php' === plugin_basename( __FILE__ ) );
@@ -45,7 +45,7 @@ if ( function_exists( 'lpb_fs' ) || function_exists( 'lpb_init' ) ) {
 	if ( LPB_HAS_PRO ) {
 		require_once LPB_DIR_PATH . 'inc/fs-init.php';
 
-		if( function_exists( 'csb_fs' ) ){
+		if( function_exists( 'lpb_fs' ) ){
 			lpb_fs()->set_basename( false, __FILE__ );
 		}
 	}
@@ -79,9 +79,7 @@ if ( function_exists( 'lpb_fs' ) || function_exists( 'lpb_init' ) ) {
 			add_filter( 'block_categories_all', [$this, 'blockCategories'] );
 
 			add_filter( 'upload_mimes', [$this, 'uploadMimes'] );
-			if ( version_compare( $GLOBALS['wp_version'], '5.1' ) >= 0 ) {
-				add_filter( 'wp_check_filetype_and_ext', [$this, 'wpCheckFileTypeAndExt'], 10, 5 );
-			} else { add_filter( 'wp_check_filetype_and_ext', [$this, 'wpCheckFileTypeAndExt'], 10, 4 ); }
+			add_filter( 'wp_check_filetype_and_ext', [$this, 'wpCheckFileTypeAndExt'], 10, 5 );
 		}
 
 		function lpbPipeChecker(){

@@ -1,10 +1,10 @@
-=== Lottie Player- Best WordPress Lottie Player Plugin ===
+=== Lottie Player- Great Lottie Player Solution ===
 Contributors: bplugins, abuhayat, charlescormier, freemius
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, lottie, animations, motion, Gutenberg block
 Requires at least: 6.2+
-Tested up to: 6.5.3
-Stable tag: 1.1.5
+Tested up to: 6.6.2
+Stable tag: 1.1.6
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -111,7 +111,7 @@ With its features, this plugin offers a comprehensive solution for integrating a
 
 ### ⭐ Check out the Parent Plugin of this plugin-
 
-🔥 **[b Blocks](https://bblockswp.com/)** – Best gutenberg blocks collections for WordPress.
+🔥 **[B Blocks](https://bblockswp.com)** – Best gutenberg blocks collections for WordPress.
 
 
 ### ⭐ Check out our other WordPress Plugins-
@@ -126,7 +126,7 @@ With its features, this plugin offers a comprehensive solution for integrating a
 
 🔥 **[3D Viewer](https://bplugins.com/products/3d-viewer)** – Display interactive 3D models on the webs.
 
-🔥 **[Advanced Post Block](https://bplugins.com/products/advanced-post-block/)** – Best Post Display Plugin for WordPress.
+🔥 **[Advanced Post Block](https://bplugins.com/products/advanced-post-block)** – Best Post Display Plugin for WordPress.
 
 
 ### Blocks
@@ -198,6 +198,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 1.1.6 - 21 May 2024 =
+* Fix issues.
+
 = 1.1.5 - 6 Feb 2024 =
 * Performance Improvement
 
@@ -248,6 +251,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Upgrade Notice ==
+
+= 1.1.6 - 21 May 2024 =
+* Fix issues.
 
 = 1.1.5 - 6 Feb 2024 =
 * Performance Improvement

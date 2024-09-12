@@ -51,15 +51,15 @@ class Activate extends BSDK{
         if (!$redirect && !strpos($_SERVER['REQUEST_URI'], 'post.php') && !strpos($_SERVER['REQUEST_URI'], 'post-new.php')) {
             update_option("$this->prefix-redirect", true); ?>
             <script>
-                window.location.href = '<?php echo "admin.php?page=" . dirname($this->base_name) ?>'
+				window.location.href = '<?php echo esc_url( admin_url( "admin.php?page=" . dirname( $this->base_name ) ) ); ?>';
             </script>
             <?php
         }
     }
 
     public function opt_in_update(){
-        $nonce = $_POST['nonce'] ?? '';
-        $actionType = $_POST['actionType'] ?? '';
+        $nonce = sanitize_text_field( $_POST['nonce'] ) ?? '';
+        $actionType = sanitize_text_field( $_POST['actionType'] ) ?? '';
 
         if(!wp_verify_nonce( $nonce, 'wp_ajax' )){
             echo wp_json_encode(['success' => false, 'message' => 'invalid nonce']);
@@ -94,7 +94,7 @@ class Activate extends BSDK{
 
     // enqueue assets
     public function enqueue_assets($hook){
-        wp_register_script("bsdk-opt-in", plugin_dir_url(plugin_dir_path( __DIR__ )).'dist/opt-in-form.js', ['react', 'react-dom'], $this->version);
+        wp_register_script("bsdk-opt-in", plugin_dir_url(plugin_dir_path( __DIR__ )).'dist/opt-in-form.js', ['react', 'react-dom'], $this->version, true);
         wp_register_style("bsdk-opt-in", plugin_dir_url(plugin_dir_path( __DIR__ )).'dist/opt-in-form.css', [], $this->version);
 
         if($hook === 'plugins.php' || $hook === "admin_page_".dirname($this->base_name)){
@@ -182,5 +182,3 @@ class Activate extends BSDK{
     }
 
 }
-
-

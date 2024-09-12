@@ -1,4 +1,6 @@
 <?php
+if ( !defined( 'ABSPATH' ) ) { exit; }
+
 class LPBHelpPage{
 	public function __construct(){
 		add_action( 'admin_menu', [$this, 'adminMenu'] );
@@ -23,7 +25,7 @@ class LPBHelpPage{
 	function adminEnqueueScripts( $hook ) {
 		if( strpos( $hook, 'lpb-help' ) ){
 			wp_enqueue_style( 'lpb-admin-help', LPB_DIR_URL . 'dist/admin-help.css', [], LPB_VERSION );
-			wp_enqueue_script( 'lpb-admin-help', LPB_DIR_URL . 'dist/admin-help.js', [ 'react', 'react-dom' ], LPB_VERSION );
+			wp_enqueue_script( 'lpb-admin-help', LPB_DIR_URL . 'dist/admin-help.js', [ 'react', 'react-dom' ], LPB_VERSION, true );
 			wp_set_script_translations( 'lpb-admin-help', 'advanced-post-block', LPB_DIR_PATH . 'languages' );
 		}
 	}

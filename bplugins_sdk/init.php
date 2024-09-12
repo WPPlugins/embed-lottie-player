@@ -8,7 +8,7 @@
 
  $this_sdk_version = '1.1.2';
 
- if(!class_exists('BPlugins_SDK')){
+if(!class_exists('BPlugins_SDK')){
 
     // require all elements
     require_once(dirname(__FILE__).'/require.php');
@@ -23,21 +23,26 @@
         
         function __construct($__FILE__, $config = null){
             $this->__FILE__ = $__FILE__;
-            $config_file = plugin_dir_path( $this->__FILE__ ).'bsdk_config.json';
+            $config_file = plugin_dir_url( $this->__FILE__ ).'bsdk_config.json';
 
             if($config){
-                $this->config = (object) wp_parse_args(json_decode(json_encode($config)), WP_B__CONFIG);
-            }elseif(file_exists($config_file)){
-                $this->config =  (object) wp_parse_args(json_decode(file_get_contents($config_file)), WP_B__CONFIG);
+                $this->config = (object) wp_parse_args(json_decode(wp_json_encode($config)), WP_B__CONFIG);
             }else {
-                $config_file = plugin_dir_path( $this->__FILE__ ).basename(__DIR__).'/config.json';
-                if(file_exists($config_file)){
-                    $this->config =  (object) wp_parse_args(json_decode(file_get_contents($config_file)), WP_B__CONFIG);
-                }else {
-                    $this->config =  (object) wp_parse_args($config, WP_B__CONFIG);
+				$response = wp_remote_get($config_file);
+                $this->config =  (object) wp_parse_args(json_decode(wp_remote_retrieve_body($response)), WP_B__CONFIG);
+
+                if(!$this->config){
+                    $config_file = plugin_dir_url( $this->__FILE__ ).basename(__DIR__).'/config.json';
+                    if(file_exists($config_file)){
+                        $response = wp_remote_get($config_file);
+                        $this->config =  (object) wp_parse_args(json_decode(wp_remote_retrieve_body($response)), WP_B__CONFIG);
+                    }else {
+                        $this->config =  (object) wp_parse_args($config, WP_B__CONFIG);
+                    }
                 }
             }
-            
+			$this->config->features = (object) $this->config->features;
+
             $this->prefix = $this->config->prefix ?? '';
 
             if($this->config->features->license && class_exists('BSDKLicense')){
@@ -110,6 +115,4 @@
             deactivate_plugins( plugin_basename( $this->__FILE__ ) );
         }
     }
- }
-
-
+}

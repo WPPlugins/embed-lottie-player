@@ -1,4 +1,6 @@
 <?php
+if ( !defined( 'ABSPATH' ) ) { exit; }
+
 class LPBCustomPost{
 	public $post_type = 'lpb';
 
@@ -15,7 +17,7 @@ class LPBCustomPost{
 	function adminEnqueueScripts( $hook ){
 		if( 'edit.php' === $hook || 'post.php' === $hook ){
 			wp_enqueue_style( 'lpb-admin-post', LPB_DIR_URL . 'dist/admin-post.css', [], LPB_VERSION );
-			wp_enqueue_script( 'lpb-admin-post', LPB_DIR_URL . 'dist/admin-post.js', [], LPB_VERSION );
+			wp_enqueue_script( 'lpb-admin-post', LPB_DIR_URL . 'dist/admin-post.js', [], LPB_VERSION, true );
 			wp_set_script_translations( 'lpb-admin-post', 'lottie-player', LPB_DIR_PATH . 'languages' );
 		}
 	}
@@ -70,10 +72,10 @@ class LPBCustomPost{
 
 	function manageLPBPostsCustomColumns( $column_name, $post_ID ) {
 		if ( $column_name == 'shortcode' ) {
-			echo "<div class='bPlAdminShortcode' id='bPlAdminShortcode-$post_ID'>
-				<input value='[lpb id=$post_ID]' onclick='copyBPlAdminShortcode($post_ID)'>
-				<span class='tooltip'>Copy To Clipboard</span>
-			</div>";
+			echo '<div class="bPlAdminShortcode" id="bPlAdminShortcode-' . esc_attr( $post_ID ) . '">
+				<input value="[lpb id=' . esc_attr( $post_ID ) . ']" onclick="copyBPlAdminShortcode(\'' . esc_attr( $post_ID ) . '\')">
+				<span class="tooltip">' . esc_html__( 'Copy To Clipboard' ) . '</span>
+			</div>';
 		}
 	}
 

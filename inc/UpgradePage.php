@@ -1,4 +1,6 @@
 <?php
+if ( !defined( 'ABSPATH' ) ) { exit; }
+
 class LPBUpgradePage{
 	public function __construct(){
 		add_action( 'admin_menu', [$this, 'adminMenu'] );
@@ -22,7 +24,7 @@ class LPBUpgradePage{
 
 	function adminEnqueueScripts( $hook ) {
 		if( strpos( $hook, 'lpb-upgrade' ) ){
-			wp_enqueue_script( 'lpb-admin-upgrade', LPB_DIR_URL . 'dist/admin-upgrade.js', [ 'react', 'react-dom' ], LPB_VERSION );
+			wp_enqueue_script( 'lpb-admin-upgrade', LPB_DIR_URL . 'dist/admin-upgrade.js', [ 'react', 'react-dom' ], LPB_VERSION, true );
 			wp_set_script_translations( 'lpb-admin-upgrade', 'advanced-post-block', LPB_DIR_PATH . 'languages' );
 		}
 	}

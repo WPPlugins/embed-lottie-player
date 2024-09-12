@@ -19,7 +19,9 @@ class BSDKLicense extends BSDK{
     }
 
     public function activeLicense(){
-        if(isset($_POST['nonce']) && !wp_verify_nonce( $_POST['nonce'], 'wp_ajax' )){
+        $nonce = sanitize_text_field( $_POST['nonce'] ) ?? null;
+
+        if(!wp_verify_nonce( $nonce, 'wp_ajax' )){
             echo wp_json_encode(['success' => false, 'message' => 'invalid nonce']);
             wp_die();
             return;
@@ -72,24 +74,24 @@ class BSDKLicense extends BSDK{
 				<div class="overlay"></div>
 					<div class="license_form">
 						<div class="popup_header">
-							<h2><?php _e("Active License", "bsdk") ?></h2>
+							<h2><?php esc_html_e("Active License", "bsdk") ?></h2>
 							<span class="closer">&times;</span>
 						</div>
 						<div class="popup_body">
-							<p><?php _e('Please enter the license key that you received in the email right after the purchase:', 'bsdk') ?></p>
+							<p><?php esc_html_e('Please enter the license key that you received in the email right after the purchase:', 'bsdk') ?></p>
 							<input type="<?php echo $this->_upgraded ? 'password' : 'text' ?>" value="<?php echo esc_attr($this->key) ?>" class="license_key" name="<?php echo esc_attr($this->prefix) ?>-license-key" />
 							<div class="license_notice"></div>
 							<div class="terms">
 								<input type="checkbox" id="agreeField" class="input agree">
-								<label for="agreeField"><?php $this->isPipe ? _e("Remove Data", 'bsdk') :  _e("I agreed to send the website url, email, and the License key to '$this->plugin_name' plugin server to verify the license key.", "bsdk"); ?></label>
+								<label for="agreeField"><?php echo $this->isPipe ? esc_html_e("Remove Data", 'bsdk') : sprintf( "I agreed to send the website url, email, and the License key to '%s' plugin server to verify the license key.", esc_html( $this->plugin_name ) ); ?></label>
 							</div>
 						</div>
 						<div class="popup_footer">
                             <span class="bpl_loader"></span>
 							<?php if($this->isPipe): ?>
-								<input type="submit" class="button button-primary btn-deactivate" value="<?php _e("Deactive License", "bsdk") ?>" />
+								<input type="submit" class="button button-primary btn-deactivate" value="<?php esc_html_e("Deactive License", "bsdk") ?>" />
 							<?php else: ?>
-								<input type="submit" disabled="true" class="button button-primary btn-activate" value="<?php _e("Active License", "bsdk") ?>" />
+								<input type="submit" disabled="true" class="button button-primary btn-activate" value="<?php esc_html_e("Active License", "bsdk") ?>" />
 							<?php endif; ?>
 						</div>
 					</div>
@@ -123,7 +125,13 @@ class BSDKLicense extends BSDK{
     }
 
     function syncLicense(){
-        $website = $_POST['website'] ?? $_SERVER['HTTP_HOST'];
+        $nonce = sanitize_text_field( $_POST['_wpnonce'] ) ?? null;
+
+		if( !wp_verify_nonce( $nonce, 'wp_ajax' )){
+			wp_send_json_error( 'Invalid Request' );
+		}
+
+        $website = sanitize_text_field( $_POST['website'] ) ?? $_SERVER['HTTP_HOST'];
         $response = ['success' => false];
         if($this->isPipe){
             $response = json_decode(wp_remote_retrieve_body( wp_remote_get("https://api.bplugins.com/wp-json/license/v1/sync-license?website=$website&product=$this->prefix&time=".time())), true);
@@ -140,7 +148,3 @@ class BSDKLicense extends BSDK{
         wp_die();
     }
 }
-
-
-
-
