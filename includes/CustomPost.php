@@ -16,8 +16,8 @@ class LPBCustomPost{
 
 	function adminEnqueueScripts( $hook ){
 		if( 'edit.php' === $hook || 'post.php' === $hook ){
-			wp_enqueue_style( 'lpb-admin-post', LPB_DIR_URL . 'dist/admin-post.css', [], LPB_VERSION );
-			wp_enqueue_script( 'lpb-admin-post', LPB_DIR_URL . 'dist/admin-post.js', [], LPB_VERSION, true );
+			wp_enqueue_style( 'lpb-admin-post', LPB_DIR_URL . 'build/admin-post.css', [], LPB_VERSION );
+			wp_enqueue_script( 'lpb-admin-post', LPB_DIR_URL . 'build/admin-post.js', [], LPB_VERSION, true );
 			wp_set_script_translations( 'lpb-admin-post', 'lottie-player', LPB_DIR_PATH . 'languages' );
 		}
 	}
@@ -56,10 +56,41 @@ class LPBCustomPost{
 
 	function onAddShortcode( $atts ) {
 		$post_id = $atts['id'];
-
 		$post = get_post( $post_id );
-		$blocks = parse_blocks( $post->post_content );
 
+		if ( !$post ) {
+			return '';
+		}
+
+		if ( post_password_required( $post ) ) {
+			return get_the_password_form( $post );
+		}
+
+		switch ( $post->post_status ) {
+			case 'publish':
+				return $this->displayContent( $post );
+
+			case 'private':
+				if (current_user_can('read_private_posts')) {
+					return $this->displayContent( $post );
+				}
+				return '';
+
+			case 'draft':
+			case 'pending':
+			case 'future':
+				if ( current_user_can( 'edit_post', $post_id ) ) {
+					return $this->displayContent( $post );
+				}
+				return '';
+
+			default:
+				return '';
+		}
+	}
+
+	function displayContent( $post ){
+		$blocks = parse_blocks( $post->post_content );
 		return render_block( $blocks[0] );
 	}
 
@@ -89,11 +120,11 @@ class LPBCustomPost{
 	function orderSubMenu( $menu_ord ){
 		global $submenu;
 
-		$sMenu = $submenu['edit.php?post_type=lpb'];
+		$sMenu = $submenu['edit.php?post_type=lpb'] ?? [];
 		$arr = [];
 		if( lpbIsPremium() ){
 			if( isset( $sMenu[5] ) ){
-				$arr[] = $sMenu[5]; // Advanced Posts
+				$arr[] = $sMenu[5]; // Lottie Player
 			}
 			if( isset( $sMenu[10] ) ){
 				$arr[] = $sMenu[10]; // Add New

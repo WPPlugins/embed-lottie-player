@@ -10,8 +10,8 @@ class LPBUpgradePage{
 	function adminMenu(){
 		add_submenu_page(
 			'edit.php?post_type=lpb',
-			__( 'Advanced Posts - Upgrade', 'advanced-post-block' ),
-			__( 'Upgrade', 'advanced-post-block' ),
+			__( 'Lottie Player - Upgrade', 'lottie-player' ),
+			__( 'Upgrade', 'lottie-player' ),
 			'manage_options',
 			'lpb-upgrade',
 			[$this, 'upgradePage']
@@ -24,8 +24,8 @@ class LPBUpgradePage{
 
 	function adminEnqueueScripts( $hook ) {
 		if( strpos( $hook, 'lpb-upgrade' ) ){
-			wp_enqueue_script( 'lpb-admin-upgrade', LPB_DIR_URL . 'dist/admin-upgrade.js', [ 'react', 'react-dom' ], LPB_VERSION, true );
-			wp_set_script_translations( 'lpb-admin-upgrade', 'advanced-post-block', LPB_DIR_PATH . 'languages' );
+			wp_enqueue_script( 'lpb-admin-upgrade', LPB_DIR_URL . 'build/admin-upgrade.js', [ 'react', 'react-dom' ], LPB_VERSION, true );
+			wp_set_script_translations( 'lpb-admin-upgrade', 'lottie-player', LPB_DIR_PATH . 'languages' );
 		}
 	}
 }
