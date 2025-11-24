@@ -4,7 +4,7 @@ Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, lottie, animations, motion, Gutenberg block
 Requires at least: 6.5+
 Tested up to: 6.8
-Stable tag: 1.2.0
+Stable tag: 1.2.1
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -29,7 +29,7 @@ Additionally, you can display captions below the player and customize their appe
 
 With its features, this plugin offers a comprehensive solution for integrating and customizing Lottie animations to elevate the visual appeal and interactivity of your WordPress website.
 
-[Plugin Demo](https://bplugins.com/products/lottie-player) | [Documentation](https://bplugins.com/docs/lottie-player) | [Get Pro Version](https://bplugins.com/products/lottie-player/#pricing)
+[Plugin Demo](https://bplugins.com/products/lottie-player) | [Documentation](https://bplugins.com/docs/lottie-player) | [Get Pro Version](https://bplugins.com/products/lottie-player/pricing)
 
 
 ### Lottie Player Features
@@ -187,10 +187,6 @@ Yes, Lottie Player provides options to customize the design of the controls. You
 
 You can post your questions on the [support forum here](https://wordpress.org/support/plugin/embed-lottie-player/)
 
-= Where do I report security bugs found in this plugin? =
-
-Please report security bugs found in the source code of the Lottie Player block - Implement Lottie animations. plugin through the [Patchstack Vulnerability Disclosure Program](https://patchstack.com/database/vdp/9e5fbc6c-86db-454b-87ea-04d86fa48e0d). The Patchstack team will assist you with verification, CVE assignment, and notify the developers of this plugin.
-
 
 == Screenshots ==
 
@@ -201,6 +197,10 @@ Please report security bugs found in the source code of the Lottie Player block 
 
 
 == Changelog ==
+
+= 1.2.1 - 24 Nov 2025 =
+* Update SDK
+* New Admin UI
 
 = 1.2.0 - 23 Apr 2025 =
 * Remove mime types.
@@ -259,7 +259,7 @@ Please report security bugs found in the source code of the Lottie Player block 
 * Not load scripts if block not used
 
 = 1.0.1 =
-* Add Scroll relative to container interactivity.
+* Add Scroll relative to container interactivity
 
 = 1.0.0 =
 * Initial Release.
