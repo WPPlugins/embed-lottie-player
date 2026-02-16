@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Embed Lottie Player - Block
  * Description: Embed Lottie player for display lottie files.
- * Version: 1.2.1
+ * Version: 1.2.2
  * Author: bPlugins
  * Author URI: https://bplugins.com
  * License: GPLv3
@@ -16,7 +16,7 @@ if ( !defined( 'ABSPATH' ) ) { exit; }
 if ( function_exists( 'lpb_fs' ) ) {
 	lpb_fs()->set_basename( false, __FILE__ );
 }else{
-	define( 'LPB_VERSION', isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.2.1' );
+	define( 'LPB_VERSION', isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.2.2' );
 	define( 'LPB_DIR_URL', plugin_dir_url( __FILE__ ) );
 	define( 'LPB_DIR_PATH', plugin_dir_path( __FILE__ ) );
 	define( 'LPB_HAS_PRO', file_exists( LPB_DIR_PATH . 'vendor/freemius/start.php' ) );
@@ -36,11 +36,24 @@ if ( function_exists( 'lpb_fs' ) ) {
 
 	class LPBPlugin{
 		function __construct(){
+			add_filter( 'plugin_row_meta', [$this, 'pluginRowMeta'], 10, 2 );
 			add_action( 'init', [$this, 'onInit'] );
 			add_filter( 'block_categories_all', [$this, 'blockCategories'] );
 			add_action( 'admin_enqueue_scripts', [ $this, 'adminEnqueueScripts' ] );
 			add_action( 'enqueue_block_editor_assets', [$this, 'enqueueBlockEditorAssets'] );
 			add_action( 'enqueue_block_assets', [$this, 'enqueueBlockAssets'] );
+		}
+
+		function pluginRowMeta( $plugin_meta, $plugin_file ) {
+			if ( strpos( $plugin_file, 'embed-lottie-player' ) !== false && time() < strtotime( '2025-12-06' ) ) {
+				$new_links = array(
+					'deal' => "<a href='https://bplugins.com/coupons/?from=plugins.php&plugin=embed-lottie-player' target='_blank' style='font-weight: 600; color: #146ef5;'>🎉 Black Friday Sale - Get up to 80% OFF Now!</a>"
+				);
+
+				$plugin_meta = array_merge( $plugin_meta, $new_links );
+			}
+
+			return $plugin_meta;
 		}
 
 		function onInit(){
