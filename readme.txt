@@ -4,7 +4,7 @@ Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, lottie, animations, motion, Gutenberg block
 Requires at least: 6.5+
 Tested up to: 6.9
-Stable tag: 1.2.3
+Stable tag: 1.2.4
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -198,8 +198,13 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 1.2.4 - 05 Mar 2026 =
+* **Fix:** SDK version mismatch.
+* **Update:** Improved internationalization (i18n) by adding proper text domains.
+* **Fix:** Caption position issues
+
 = 1.2.3 - 23 Feb 2026 =
-* **Update:** New Admin Dashboard
+* **Update:** Admin Dashboard - Improved UI with better navigation and clearer feature organization.
 
 = 1.2.1 - 24 Nov 2025 =
 * **Update:** SDK
@@ -259,7 +264,7 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 * Add translate feature
 
 = 1.0.2 =
-* Not load scripts if block not used
+* Not load scripts if block not used.
 
 = 1.0.1 =
 * Add Scroll relative to container interactivity.
