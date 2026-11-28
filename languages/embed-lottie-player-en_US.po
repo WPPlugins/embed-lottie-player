@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: Embed Lottie Player 1.3.1\n"
+"Project-Id-Version: Embed Lottie Player 1.4.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/embed-lottie-player\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-16T13:19:00+00:00\n"
+"POT-Creation-Date: 2026-11-25T14:38:06+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: embed-lottie-player\n"
@@ -751,7 +751,7 @@ msgstr ""
 
 #: build/index.js:1
 #: build/admin/dashboard.js:1
-msgid "Have an idea that would make this plugin even better? Let us know — we love hearing from you."
+msgid "Have an idea that would make this plugin even better? Let us know, we love hearing from you."
 msgstr ""
 
 #: build/index.js:1
@@ -766,7 +766,7 @@ msgstr ""
 
 #: build/index.js:1
 #: build/admin/dashboard.js:1
-msgid "We're a small team pouring our heart into this plugin — your honest review keeps us going and helps others discover it. It only takes 30 seconds."
+msgid "We're a small team pouring our heart into this plugin, your honest review keeps us going and helps others discover it. It only takes 30 seconds."
 msgstr ""
 
 #: build/index.js:1
@@ -1180,6 +1180,10 @@ msgstr ""
 
 #: build/index.js:1
 msgid "Loading icons..."
+msgstr ""
+
+#: build/index.js:1
+msgid "No icons found matching your search."
 msgstr ""
 
 #: build/index.js:1
@@ -1832,76 +1836,43 @@ msgid "Flip Left"
 msgstr ""
 
 #: build/index.js:1
-msgid "Player Alignment"
-msgstr ""
-
-#: build/index.js:1
-msgid "Player in left"
-msgstr ""
-
-#: build/index.js:1
-msgid "Player in center"
-msgstr ""
-
-#: build/index.js:1
-msgid "Player in right"
-msgstr ""
-
-#: build/index.js:1
-msgid "Lottie file url:"
-msgstr ""
-
-#: build/index.js:1
-msgid "Support only .json or .lottie file!"
-msgstr ""
-
-#: build/index.js:1
-msgid "Show Controls"
-msgstr ""
-
-#: build/index.js:1
-msgid "Enable Autoplay"
-msgstr ""
-
-#: build/index.js:1
-msgid "Enable Loop"
-msgstr ""
-
-#: build/index.js:1
-msgid "Link the player:"
-msgstr ""
-
-#: build/index.js:1
-msgid "If you want to link the player, enter the link here. Otherwise, leave as blank."
-msgstr ""
-
-#: build/index.js:1
-msgid "Unlock hover play, bounce mode, reverse direction, speed, count, interval and open link in new tab with Premium version."
-msgstr ""
-
-#: build/index.js:1
-#: build/admin/dashboard.js:1
-msgid "Interactivity"
-msgstr ""
-
-#: build/index.js:1
-msgid "Lottie Interactivity"
-msgstr ""
-
-#: build/index.js:1
-msgid "Trigger animations on scroll, cursor move, click, or viewport entry - 8 interaction modes for immersive, scroll-synced & cursor-driven experiences."
-msgstr ""
-
-#: build/index.js:1
-msgid "Caption"
-msgstr ""
-
-#: build/index.js:1
 msgid "Lottie Caption"
 msgstr ""
 
 #: build/index.js:1
 msgid "Add engaging captions to your animations - control text, alignment, typography, colors & spacing to match your brand."
+msgstr ""
+
+#: build/index.js:1
+msgid "Performance & Accessibility"
+msgstr ""
+
+#: build/index.js:1
+msgid "Lazy Load"
+msgstr ""
+
+#: build/index.js:1
+msgid "Load the animation only when it is about to enter the viewport."
+msgstr ""
+
+#: build/index.js:1
+msgid "Respect Reduced Motion"
+msgstr ""
+
+#: build/index.js:1
+msgid "Disable autoplay and motion driven interactivity for visitors who prefer reduced motion."
+msgstr ""
+
+#: build/index.js:1
+msgid "Works only when Reduce Motion is on in the visitor's device settings."
+msgstr ""
+
+#: build/index.js:1
+msgid "Description:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Describe the animation for screen reader users."
 msgstr ""
 
 #: build/index.js:1
@@ -1933,6 +1904,112 @@ msgid "Thumb Color:"
 msgstr ""
 
 #: build/index.js:1
+msgid "Player Alignment"
+msgstr ""
+
+#: build/index.js:1
+msgid "Player in left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Player in center"
+msgstr ""
+
+#: build/index.js:1
+msgid "Player in right"
+msgstr ""
+
+#: build/index.js:1
+msgid "Lottie file url:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Enter lottie file url"
+msgstr ""
+
+#: build/index.js:1
+msgid "Support only .json or .lottie file!"
+msgstr ""
+
+#: build/index.js:1
+msgid "Show Controls"
+msgstr ""
+
+#: build/index.js:1
+msgid "Enable Autoplay"
+msgstr ""
+
+#: build/index.js:1
+msgid "Enable Loop"
+msgstr ""
+
+#: build/index.js:1
+msgid "Enable Hover"
+msgstr ""
+
+#: build/index.js:1
+msgid "Mode:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Direction:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Count (Set 0 to infinite):"
+msgstr ""
+
+#: build/index.js:1
+msgid "Speed:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Link the player:"
+msgstr ""
+
+#: build/index.js:1
+msgid "If you want to link the player, enter the link here. Otherwise, leave as blank."
+msgstr ""
+
+#: build/index.js:1
+msgid "Open link in a new tab"
+msgstr ""
+
+#: build/index.js:1
+msgid "Unlock interval between loops, play segment, scroll & cursor interactivity and caption with Premium version."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Interactivity"
+msgstr ""
+
+#: build/index.js:1
+msgid "Interactivity:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Interactivity will not working in backend(editor)."
+msgstr ""
+
+#: build/index.js:1
+msgid "Offset (%)"
+msgstr ""
+
+#. %s: Viewport offset percentage.
+#: build/index.js:1
+msgid "Play animation when lottie player reached at %s %% of viewport"
+msgstr ""
+
+#: build/index.js:1
+msgid "Sync with scroll, scroll relative to container, scroll with offset, cursor position and movement, and play on click are available in the Premium version."
+msgstr ""
+
+#: build/index.js:1
+msgid "Caption"
+msgstr ""
+
+#: build/index.js:1
 #: build/admin/dashboard.js:1
 msgid "Feature Comparison"
 msgstr ""
@@ -1954,7 +2031,7 @@ msgstr ""
 
 #: build/index.js:1
 #: build/admin/dashboard.js:1
-msgid "Turn <strong>Autoplay</strong>, <strong>Loop</strong>, and <strong>Show Controls</strong> on or off. Set the player width, height, and alignment, and color the control bar to match your design."
+msgid "Turn <strong>Autoplay</strong>, <strong>Loop</strong>, <strong>Hover</strong> and <strong>Show Controls</strong> on or off, and set the <strong>Mode</strong>, <strong>Direction</strong>, <strong>Count</strong> and <strong>Speed</strong>. Set the player width and alignment, and color the control bar to match your design."
 msgstr ""
 
 #: build/index.js:1
@@ -1964,7 +2041,7 @@ msgstr ""
 
 #: build/index.js:1
 #: build/admin/dashboard.js:1
-msgid "Optionally add a link to the player, then publish. Captions, hover play, direction, speed, and <strong>Interactivity</strong> are available in Pro."
+msgid "Optionally add a link to the player (in a new tab if you like) and play the animation when it becomes visible, then publish. Captions, play segments, and scroll, cursor and click <strong>Interactivity</strong> are available in Pro."
 msgstr ""
 
 #: build/index.js:1
@@ -1974,42 +2051,7 @@ msgstr ""
 
 #: build/index.js:1
 #: build/admin/dashboard.js:1
-msgid "Get 45% off on Lottie Player Pro this Black Friday!<br />Upload .json and .lottie files directly with advanced scroll & cursor interactivity."
-msgstr ""
-
-#: build/index.js:1
-#: build/admin/dashboard.js:1
-msgid "View More Changelogs"
-msgstr ""
-
-#: build/index.js:1
-#: build/admin/dashboard.js:1
-msgid "Upload .json & .lottie Files"
-msgstr ""
-
-#: build/index.js:1
-#: build/admin/dashboard.js:1
-msgid "Upload Lottie files from media library."
-msgstr ""
-
-#: build/index.js:1
-#: build/admin/dashboard.js:1
-msgid "Animation options like Speed, Count, Interval."
-msgstr ""
-
-#: build/index.js:1
-#: build/admin/dashboard.js:1
-msgid "Forward or Backward Direction."
-msgstr ""
-
-#: build/index.js:1
-#: build/admin/dashboard.js:1
-msgid "Interactivity to play the Animation based on different interactivity."
-msgstr ""
-
-#: build/index.js:1
-#: build/admin/dashboard.js:1
-msgid "Shortcode support to display lottie player anywhere."
+msgid "Get 45% off on Lottie Player Pro this Black Friday!<br />Unlock advanced scroll & cursor interactivity, play segments and styled captions."
 msgstr ""
 
 #: build/index.js:1
@@ -2019,12 +2061,52 @@ msgstr ""
 
 #: build/index.js:1
 #: build/admin/dashboard.js:1
-msgid "Default Player"
+msgid "Click to Play Trigger"
 msgstr ""
 
 #: build/index.js:1
 #: build/admin/dashboard.js:1
-msgid "Hover & Click Triggers"
+msgid "View More Changelogs"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Scroll, cursor and click Interactivity."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Play a segment of the animation with start and end frames."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Interval between animation loops."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Play Segment & Loop Interval"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Caption with full styling options."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Shortcode support to display lottie player anywhere."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Custom Captions & Typography"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Default Player"
 msgstr ""
 
 #: build/index.js:1
@@ -2035,11 +2117,6 @@ msgstr ""
 #: build/index.js:1
 #: build/admin/dashboard.js:1
 msgid "Bounce Mode"
-msgstr ""
-
-#: build/index.js:1
-#: build/admin/dashboard.js:1
-msgid "Custom Captions & Typography"
 msgstr ""
 
 #: build/index.js:1
@@ -2109,7 +2186,55 @@ msgstr ""
 
 #: build/index.js:1
 #: build/admin/dashboard.js:1
-msgid "Paste the URL of your <strong>.json</strong> or <strong>.lottie</strong> animation into the <strong>Lottie file url</strong> field in the block settings sidebar. With Pro, upload files directly from the WordPress media library."
+msgid "Upload a <strong>.json</strong> or <strong>.lottie</strong> animation from the WordPress media library, or paste its URL into the <strong>Lottie file url</strong> field in the block settings sidebar."
+msgstr ""
+
+#: build/index.js:1
+msgid "Bounce"
+msgstr ""
+
+#: build/index.js:1
+msgid "Forward"
+msgstr ""
+
+#: build/index.js:1
+msgid "Backward"
+msgstr ""
+
+#: build/index.js:1
+msgid "No Interactivity"
+msgstr ""
+
+#: build/index.js:1
+msgid "Play animation when visible"
+msgstr ""
+
+#: build/index.js:1
+msgid "Sync with scroll"
+msgstr ""
+
+#: build/index.js:1
+msgid "Scroll relative to container"
+msgstr ""
+
+#: build/index.js:1
+msgid "Scroll with offset"
+msgstr ""
+
+#: build/index.js:1
+msgid "Sync animation with cursor position"
+msgstr ""
+
+#: build/index.js:1
+msgid "Sync animation with cursor horizontal movement"
+msgstr ""
+
+#: build/index.js:1
+msgid "Play animation on click"
+msgstr ""
+
+#: build/index.js:1
+msgid "General"
 msgstr ""
 
 #: build/index.js:1
@@ -2118,10 +2243,6 @@ msgstr ""
 
 #: build/index.js:1
 msgid "Link"
-msgstr ""
-
-#: build/index.js:1
-msgid "General"
 msgstr ""
 
 #. Plugin Name of the plugin
@@ -2157,15 +2278,15 @@ msgstr ""
 msgid "Lottie Player"
 msgstr ""
 
-#: plugin.php:131
+#: plugin.php:132
 msgid "Help & Demos"
 msgstr ""
 
-#: plugin.php:142
+#: plugin.php:143
 msgid "Upgrade to Pro & Save 45% This BFCM!"
 msgstr ""
 
-#: plugin.php:161
+#: plugin.php:162
 msgid "Lottie Player Block"
 msgstr ""
 

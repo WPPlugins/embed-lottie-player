@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Embed Lottie Player
  * Description: Embed Lottie player for display lottie files.
- * Version: 1.3.1
+ * Version: 1.4.0
  * Author: bPlugins
  * Author URI: https://bplugins.com
  * Plugin URI: https://bplugins.com/products/lottie-player/
@@ -20,12 +20,13 @@ if ( !defined( 'ABSPATH' ) ) { exit; }
 if ( function_exists( 'lpb_fs' ) ) {
 	lpb_fs()->set_basename( true, __FILE__ );
 } else {
-	define( 'LPB_VERSION', ( defined( 'WP_DEBUG' ) && WP_DEBUG ) ? time() : '1.3.1' );
+	define( 'LPB_VERSION', ( defined( 'WP_DEBUG' ) && WP_DEBUG ) ? time() : '1.4.0' );
 	define( 'LPB_DIR_URL', plugin_dir_url( __FILE__ ) );
 	define( 'LPB_DIR_PATH', plugin_dir_path( __FILE__ ) );
 
 	require_once LPB_DIR_PATH . 'includes/fs-lite.php';
 	require_once LPB_DIR_PATH . 'includes/admin/SubMenu.php';
+	require_once LPB_DIR_PATH . 'includes/mimes.php';
 
 	if( !class_exists( 'LPBPlugin' ) ){
 		class LPBPlugin{
@@ -178,6 +179,7 @@ if ( function_exists( 'lpb_fs' ) ) {
 
 			public function enqueueBlockAssets(){
 				wp_register_script( 'dotLottiePlayer', LPB_DIR_URL . '/public/js/dotlottie-player.js', [], '1.5.7', true );
+				wp_register_script( 'lottieInteractivity', LPB_DIR_URL . '/public/js/lottie-interactivity.min.js', [ 'dotLottiePlayer' ], '1.5.2', true );
 			}
 
 			/**

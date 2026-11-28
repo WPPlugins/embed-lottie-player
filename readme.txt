@@ -4,7 +4,7 @@ Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, lottie, animations, motion, Gutenberg block
 Requires at least: 6.5
 Tested up to: 7.1
-Stable tag: 1.3.1
+Stable tag: 1.4.0
 Requires PHP: 7.4
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -21,11 +21,9 @@ This plugin has a huge number of options that you can use to achieve your desire
 
 This WordPress plugin empowers you to easily integrate Lottie animations into your website with customizable features to enhance user interaction and design.
 
-You can easily configure controls, autoplay, looping, links, and player alignment to seamlessly integrate animations into your website pages.
+You can easily configure controls, autoplay, looping, hover, playback mode, direction, count, speed, links, and player alignment to seamlessly integrate animations into your website pages. Upload both .json and .lottie file formats directly from the media library, lazy load the player for faster pages, respect visitors' reduced motion preference, and describe the animation for screen reader users - all for free.
 
-With the pro version, unlock advanced functionalities including the ability to upload both .json and .lottie file formats directly to the Lottie Player. Enable hover interactions, choose playback modes, set animation direction and counts, and adjust playback speed and interval for precise control over animation behavior. 
-
-Increase user experience by opening links in new tabs, and adding interactivity options like scroll synchronization, cursor movement effects, and click-triggered animations.
+With the pro version, unlock advanced functionalities including interactivity options like scroll synchronization, cursor movement effects, and click-triggered animations. Play a specific segment of the animation with start and end frames, and set an interval between animation loops for precise control over animation behavior.
 
 Additionally, you can display captions below the player and customize their appearance with various styling options including text alignment, typography, colors, padding, and margins.
 
@@ -37,21 +35,13 @@ With its features, this plugin offers a comprehensive solution for integrating a
 ### Lottie Player Features
 - **File:** Enter both the .json and .lottie file url.
 
+- **Upload File:** Upload both the .json and .lottie file formats from the media library.
+
 - **Controls:** You can show controls to allow users to interact with the player.
 
 - **Autoplay:** You have the option to enable autoplay, allowing the animation to start automatically.
 
 - **Loop:** You can enable looping, making the animation repeat seamlessly.
-
-- **Link:** You can add a link to the player, allowing users to navigate to a specific URL.
-
-- **Width and Align the player:** You can set the width for the player to match your desired design. Also, can align the player to the left, center, or right within its container.
-
-- **Customize the player controls:** Adjust the Height, Background Color, Icons Color, Icons Hover Color, Icon Active Color, Tracker Color, and Thumb Color to fit your website's style.
-
-
-### Lottie Player Pro Features
-- **Upload File:** Upload both the .json and .lottie file formats to use with Lottie Player.
 
 - **Hover:** The hover feature lets you enable interaction when the mouse hovers over the player.
 
@@ -63,15 +53,33 @@ With its features, this plugin offers a comprehensive solution for integrating a
 
 - **Speed:** You can adjust the playback speed of the animation.
 
+- **Link:** You can add a link to the player, allowing users to navigate to a specific URL. Optionally open it in a new tab.
+
+- **Play animation when visible:** Play the animation when the player enters the viewport.
+
+- **Lazy Load:** Load the animation only when it is about to enter the viewport for faster pages.
+
+- **Reduced Motion:** Disable autoplay and motion driven interactivity for visitors who turned on Reduce Motion in their device settings.
+
+- **Description:** Describe the animation for screen reader users.
+
+- **Width and Align the player:** You can set the width for the player to match your desired design. Also, can align the player to the left, center, or right within its container.
+
+- **Customize the player controls:** Adjust the Height, Background Color, Icons Color, Icons Hover Color, Icon Active Color, Tracker Color, and Thumb Color to fit your website's style.
+
+
+### Lottie Player Pro Features
 - **Interval:** This option enables you to set an interval between animation loops.
 
-- **Open link in a new tab:** Enable to open the link in the new tab.
+- **Play Segment:** Play only a part of the animation using start and end frames.
 
-- **Interactivity:** Set different Interactions such as **Sync with scroll, Scroll relative to the container, Scroll with offset, Sync animation with cursor position, Sync animation with cursor horizontal movement, Play animation on click, Play animation when visible**.
+- **Interactivity:** Set different Interactions such as **Sync with scroll, Scroll relative to the container, Scroll with offset, Sync animation with cursor position, Sync animation with cursor horizontal movement, Play animation on click**.
 
 - **Caption:** Show caption below the player.
 
 - **Caption Styles:** Customize the caption's appearance, including Text alignment, Typography, Colors(text and background), Padding, and Margin.
+
+- **Shortcode:** Save a player and show it anywhere with a shortcode, such as in classic editor content, widgets and page builders.
 
 
 ### How to use Lottie Player
@@ -159,7 +167,7 @@ This plugin provides 1 block.
 
 = Can I upload the Lottie file? =
 
-Yes, you can upload both the .json and .lottie file formats to use with Lottie Player. Please note that uploading files is a premium feature.
+Yes, you can upload both the .json and .lottie file formats from the media library to use with Lottie Player - for free.
 
 = Can I set the width and align the player? =
 
@@ -171,11 +179,15 @@ Yes, you can show the controls and interact with them to control the Lottie Play
 
 = How many features does the Lottie Player have? =
 
-You can show Controls, enable Autoplay, Loop and Link to the player for free. Also has premium features such as enable Hover, set Mode, Direction, Count, Speed, Interval, and toggle Link in a new tab.
+You can upload Lottie files, show Controls, enable Autoplay, Loop, Hover, set Mode, Direction, Count, Speed, Link (with new tab option), Lazy Load, Reduced Motion and screen reader Description for free. Premium features include Interval between loops, Play Segment, Interactivity, and Caption with styles.
 
 = Can I use interactivity with the Lottie player? =
 
-Yes, Lottie Player supports various interactive features as part of its premium features. You can use interactivity such as 'Sync with scroll, Scroll relative to the container, Scroll with offset, Sync animation with cursor position, Sync animation with cursor horizontal movement, Play animation on click, Play animation when visible'.
+Yes. 'Play animation when visible' is available for free. The premium version adds interactivity such as 'Sync with scroll, Scroll relative to the container, Scroll with offset, Sync animation with cursor position, Sync animation with cursor horizontal movement, Play animation on click'.
+
+= Is the Lottie Player accessible? =
+
+Yes, you can add a description for screen reader users, and the player can respect visitors' reduced motion preference by disabling autoplay and motion driven interactivity.
 
 = Can I display the caption below the player? =
 
@@ -199,6 +211,16 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Changelog ==
+
+= 1.4.0 - 26 Nov 2026 =
+* **Security:** Fixed a stored XSS where a Contributor could set the player link to a javascript: URL that ran a script when someone clicked the player (CWE-79). Links now only allow http, https, mailto and tel, checked on the server and again in the browser.
+* **Security:** Block settings are now encoded more strictly before they reach the page.
+* **New:** Upload .json and .lottie files from the media library. Uploads are checked to be real Lottie animations.
+* **New:** Hover play, Mode (normal or bounce), Direction, Count and Speed options
+* **New:** Open the player link in a new tab
+* **New:** 'Play animation when visible' interactivity
+* **New:** Lazy Load - load the animation only when it is about to enter the viewport
+* **New:** Accessibility - screen reader description and reduced motion support
 
 = 1.3.1 - 17 Nov 2026 =
 * **Improvement:** Fix minor issues.
